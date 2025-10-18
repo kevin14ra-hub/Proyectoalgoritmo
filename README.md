@@ -1,2 +1,0 @@
-# Proyectoalgoritmo
-Proyecto segundo semestre 
